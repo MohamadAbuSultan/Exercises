@@ -1,0 +1,11 @@
+function greet(name){
+  console.log(`Welcome ${name}`);
+}
+
+function processUserData(name, callback){
+  setTimeout(() => {
+    callback(name);
+  }, 1000)
+}
+
+processUserData("Mohamad", greet);
