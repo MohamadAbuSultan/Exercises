@@ -1,0 +1,9 @@
+function getUserDataPromise(name){
+    return new Promise((resolve) => {
+        setTimeout(() => {
+            resolve(`Welcome ${name}`);
+        }, 1000);
+    });
+}
+
+getUserDataPromise("Mohamad").then((result) => console.log(result))
