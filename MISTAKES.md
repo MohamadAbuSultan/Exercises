@@ -116,3 +116,65 @@ const names = users
 ```
 
 **Key insight:** `filter()` reduces the array; `map()` reshapes it. They compose naturally because `filter()` returns a new array that `map()` can immediately operate on.
+
+---
+
+## ❌ Mistake 5 — Checking only one condition in `filter()`
+
+**Encountered in:** [Exercise 5 – Get Affordable Products](./05-get-affordable-products/)
+
+### The mistake
+Filtering only by price would also include an affordable product that is out of stock. Both requirements must be true.
+
+### The Fix
+Combine the conditions with `&&` in the `filter()` callback:
+
+```js
+products
+  .filter((product) => product.inStock === true && product.price <= 500)
+  .map((product) => product.name);
+```
+
+**Lesson:** `&&` ensures an item passes only when it satisfies every required condition.
+
+---
+
+## ❌ Mistake 6 — Hard-coding the input instead of accepting an array parameter
+
+**Encountered in:** [Exercises 5 and 6](./05-get-affordable-products/)
+
+### The mistake
+Using the outer `products` or `orders` array directly inside a function ties it to one specific input and makes it harder to reuse.
+
+### The Fix
+Accept the array as an explicit function parameter:
+
+```js
+function getAffordableProducts(products) {
+  return products
+    .filter((product) => product.inStock === true && product.price <= 500)
+    .map((product) => product.name);
+}
+```
+
+**Lesson:** Pass the data a function needs as parameters so it can work with different arrays.
+
+---
+
+## ❌ Mistake 7 — Naming a callback parameter after a computed value
+
+**Encountered in:** [Exercise 6 – Get Expensive Orders](./06-get-expensive-orders/)
+
+### The mistake
+Naming the `filter()` callback parameter `total` is misleading when the callback receives an entire order object, not its total.
+
+### The Fix
+Name the parameter `order` to reflect the value passed to the callback:
+
+```js
+orders
+  .filter((order) => order.price * order.quantity >= 500)
+  .map((order) => order.product);
+```
+
+**Lesson:** Use clear callback parameter names that describe each array element; the expression `order.price * order.quantity` computes its total.

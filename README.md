@@ -12,6 +12,8 @@ A collection of exercises to practice core JavaScript array methods: `filter()` 
 | 2 | [`02-add-tax`](./02-add-tax/) | Apply 10% price increase | `map()` | `[11, 22, 33, 44]` |
 | 3 | [`03-get-user-names`](./03-get-user-names/) | Extract names from objects | `map()` | `["Ali", "Sara", "Omar"]` |
 | 4 | [`04-get-adult-names`](./04-get-adult-names/) | Filter adults, then get names | `filter()` + `map()` | `["Sara", "Lina"]` |
+| 5 | [`05-get-affordable-products`](./05-get-affordable-products/) | Find in-stock products priced at $500 or less | `filter()` + `map()` | `["Keyboard", "Monitor"]` |
+| 6 | [`06-get-expensive-orders`](./06-get-expensive-orders/) | Find orders totaling $500 or more | `filter()` + `map()` | `["Laptop", "Monitor"]` |
 
 ---
 
@@ -50,6 +52,24 @@ A collection of exercises to practice core JavaScript array methods: `filter()` 
 - **Goal:** Return names of users aged 18 or older.
 - **Constraint:** No `for` loops; use `filter()` and `map()` as a pipeline.
 - **Expected Output:** `["Sara", "Lina"]`
+
+---
+
+### Exercise 5 — Get Affordable Products
+- **Folder:** [`05-get-affordable-products`](./05-get-affordable-products/)
+- **Input:** Array of `{ name, price, inStock }` product objects.
+- **Goal:** Return names of products that are in stock and priced at $500 or less.
+- **Constraint:** Use `filter()` and `map()` as a pipeline.
+- **Expected Output:** `["Keyboard", "Monitor"]`
+
+---
+
+### Exercise 6 — Get Expensive Orders
+- **Folder:** [`06-get-expensive-orders`](./06-get-expensive-orders/)
+- **Input:** Array of `{ product, price, quantity }` order objects.
+- **Goal:** Return product names for orders whose total (`price * quantity`) is at least $500.
+- **Constraint:** Use `filter()` and `map()` as a pipeline.
+- **Expected Output:** `["Laptop", "Monitor"]`
 
 ---
 
