@@ -1,0 +1,69 @@
+# 📚 JavaScript Array Methods Exercises
+
+A collection of exercises to practice core JavaScript array methods: `filter()` and `map()`.
+
+---
+
+## 🗂️ Exercise Index
+
+| # | Folder | Topic | Method(s) Used | Expected Output |
+|---|--------|-------|----------------|-----------------|
+| 1 | [`01-get-even-numbers`](./01-get-even-numbers/) | Filter even numbers | `filter()` | `[2, 4, 6]` |
+| 2 | [`02-add-tax`](./02-add-tax/) | Apply 10% price increase | `map()` | `[11, 22, 33, 44]` |
+| 3 | [`03-get-user-names`](./03-get-user-names/) | Extract names from objects | `map()` | `["Ali", "Sara", "Omar"]` |
+| 4 | [`04-get-adult-names`](./04-get-adult-names/) | Filter adults, then get names | `filter()` + `map()` | `["Sara", "Lina"]` |
+
+---
+
+## 📋 Exercises Overview
+
+### Exercise 1 — Get Even Numbers
+- **Folder:** [`01-get-even-numbers`](./01-get-even-numbers/)
+- **Input:** `[1, 2, 3, 4, 5, 6]`
+- **Goal:** Return only even numbers.
+- **Constraint:** No `for` or `while` loops.
+- **Expected Output:** `[2, 4, 6]`
+
+---
+
+### Exercise 2 — Add Tax
+- **Folder:** [`02-add-tax`](./02-add-tax/)
+- **Input:** `[10, 20, 30, 40]`
+- **Goal:** Return a new array with each price increased by 10%.
+- **Constraint:** No `for` loops or `filter()`.
+- **Expected Output:** `[11, 22, 33, 44]`
+
+---
+
+### Exercise 3 — Get User Names
+- **Folder:** [`03-get-user-names`](./03-get-user-names/)
+- **Input:** Array of `{ name, age }` objects.
+- **Goal:** Extract and return only the names.
+- **Constraint:** Use `map()`, not `Map` (the data structure).
+- **Expected Output:** `["Ali", "Sara", "Omar"]`
+
+---
+
+### Exercise 4 — Get Adult Names
+- **Folder:** [`04-get-adult-names`](./04-get-adult-names/)
+- **Input:** Array of `{ name, age }` objects with mixed ages.
+- **Goal:** Return names of users aged 18 or older.
+- **Constraint:** No `for` loops; use `filter()` and `map()` as a pipeline.
+- **Expected Output:** `["Sara", "Lina"]`
+
+---
+
+## 🧠 Key Concepts
+
+| Method | Purpose | Returns |
+|--------|---------|---------|
+| `filter(fn)` | Keep elements where `fn` returns `true` | New (shorter) array |
+| `map(fn)` | Transform every element using `fn` | New array of same length |
+
+> **Pipeline pattern:** `filter()` first to narrow the data, then `map()` to transform it.
+
+---
+
+## 📝 Lessons Learned
+
+See [`MISTAKES.md`](./MISTAKES.md) for documented lessons and common pitfalls encountered during these exercises.
