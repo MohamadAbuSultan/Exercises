@@ -1,6 +1,6 @@
 # 📚 JavaScript Array Methods Exercises
 
-A collection of exercises to practice core JavaScript array methods: `filter()` and `map()`.
+A collection of exercises to practice core JavaScript array methods: `filter()`, `map()`, and `reduce()`.
 
 ---
 
@@ -14,6 +14,9 @@ A collection of exercises to practice core JavaScript array methods: `filter()` 
 | 4 | [`04-get-adult-names`](./04-get-adult-names/) | Filter adults, then get names | `filter()` + `map()` | `["Sara", "Lina"]` |
 | 5 | [`05-get-affordable-products`](./05-get-affordable-products/) | Find in-stock products priced at $500 or less | `filter()` + `map()` | `["Keyboard", "Monitor"]` |
 | 6 | [`06-get-expensive-orders`](./06-get-expensive-orders/) | Find orders totaling $500 or more | `filter()` + `map()` | `["Laptop", "Monitor"]` |
+| 7 | [`07-get-cart-total`](./07-get-cart-total/) | Calculate the total price of all cart items | `reduce()` | `1350` |
+| 8 | [`08-get-balance`](./08-get-balance/) | Calculate the final balance from income and expenses | `reduce()` | `1200` |
+| 9 | [`09-get-passing-students`](./09-get-passing-students/) | Find passing students and return their names | `filter()` + `map()` | `["Ali", "Sara", "Lina"]` |
 
 ---
 
@@ -73,12 +76,40 @@ A collection of exercises to practice core JavaScript array methods: `filter()` 
 
 ---
 
+### Exercise 7 — Get Cart Total
+- **Folder:** [`07-get-cart-total`](./07-get-cart-total/)
+- **Input:** Array of `{ product, price, quantity }` cart items.
+- **Goal:** Calculate and return the total price of all items (`price * quantity`).
+- **Constraint:** Use `reduce()` only; do not use `map()` or `for` loops.
+- **Expected Output:** `1350`
+
+---
+
+### Exercise 8 — Get Balance
+- **Folder:** [`08-get-balance`](./08-get-balance/)
+- **Input:** Array of `{ type, amount }` transactions.
+- **Goal:** Return the final balance by adding income and subtracting expenses.
+- **Constraint:** Use `reduce()` only.
+- **Expected Output:** `1200`
+
+---
+
+### Exercise 9 — Get Passing Students
+- **Folder:** [`09-get-passing-students`](./09-get-passing-students/)
+- **Input:** Array of `{ name, grade }` student objects.
+- **Goal:** Return names of students with a grade of 60 or higher.
+- **Constraint:** Use `filter()` and `map()`; do not modify the input array.
+- **Expected Output:** `["Ali", "Sara", "Lina"]`
+
+---
+
 ## 🧠 Key Concepts
 
 | Method | Purpose | Returns |
 |--------|---------|---------|
 | `filter(fn)` | Keep elements where `fn` returns `true` | New (shorter) array |
 | `map(fn)` | Transform every element using `fn` | New array of same length |
+| `reduce(fn, initialValue)` | Accumulate array elements into one result | A single value |
 
 > **Pipeline pattern:** `filter()` first to narrow the data, then `map()` to transform it.
 
