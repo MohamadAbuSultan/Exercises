@@ -1,6 +1,6 @@
 # 📚 JavaScript Array Methods Exercises
 
-A collection of exercises to practice core JavaScript array methods: `filter()`, `map()`, and `reduce()`.
+A collection of exercises to practice core JavaScript array methods: `filter()`, `map()`, `reduce()`, and `sort()`.
 
 ---
 
@@ -17,6 +17,7 @@ A collection of exercises to practice core JavaScript array methods: `filter()`,
 | 7 | [`07-get-cart-total`](./07-get-cart-total/) | Calculate the total price of all cart items | `reduce()` | `1350` |
 | 8 | [`08-get-balance`](./08-get-balance/) | Calculate the final balance from income and expenses | `reduce()` | `1200` |
 | 9 | [`09-get-passing-students`](./09-get-passing-students/) | Find passing students and return their names | `filter()` + `map()` | `["Ali", "Sara", "Lina"]` |
+| 10 | [`10-get-sorted-product-names`](./10-get-sorted-product-names/) | Sort products by price and return their names | `sort()` + `map()` | `["Mouse", "Keyboard", "Monitor", "Laptop"]` |
 
 ---
 
@@ -103,6 +104,15 @@ A collection of exercises to practice core JavaScript array methods: `filter()`,
 
 ---
 
+### Exercise 10 — Get Sorted Product Names
+- **Folder:** [`10-get-sorted-product-names`](./10-get-sorted-product-names/)
+- **Input:** Array of `{ name, price }` product objects.
+- **Goal:** Return product names ordered by price from lowest to highest.
+- **Constraint:** Use `sort()` and `map()`; do not modify the input array.
+- **Expected Output:** `["Mouse", "Keyboard", "Monitor", "Laptop"]`
+
+---
+
 ## 🧠 Key Concepts
 
 | Method | Purpose | Returns |
@@ -110,6 +120,7 @@ A collection of exercises to practice core JavaScript array methods: `filter()`,
 | `filter(fn)` | Keep elements where `fn` returns `true` | New (shorter) array |
 | `map(fn)` | Transform every element using `fn` | New array of same length |
 | `reduce(fn, initialValue)` | Accumulate array elements into one result | A single value |
+| `sort(compareFn)` | Order array elements using a comparison function | The sorted array (mutates the original) |
 
 > **Pipeline pattern:** `filter()` first to narrow the data, then `map()` to transform it.
 
